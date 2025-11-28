@@ -6,9 +6,9 @@ namespace Ucu.Poo.Restaurant
     /// </summary>
     public class Dish
     {
-        public string Name { get; }
-        public double Price { get; }
-        public bool IsVegetarian { get; }
+        public string Name { get; private set; }
+        public double Price { get; private set; }
+        public bool IsVegetarian { get; private set; }
 
         public Dish(string name, double price, bool isVegetarian)
         {

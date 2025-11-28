@@ -11,11 +11,6 @@ namespace Ucu.Poo.Restaurant
     {
         private List<Dish> dishes = new List<Dish>();
 
-        public Menu()
-        {
-            
-        }
-
         public void AddDish(Dish dish)
         {
             dishes.Add(dish);

@@ -8,7 +8,7 @@ namespace Ucu.Poo.Restaurant
     public class Table
     {
         private List<Dish> order = new List<Dish>();
-        public int Number { get; }
+        public int Number { get; private set; }
 
         public bool IsOccupied { get; private set; }
 
@@ -19,12 +19,12 @@ namespace Ucu.Poo.Restaurant
 
         public void Ocupy()
         {
-            this.IsOccupied = true;
+            IsOccupied = true;
         }
 
         public void Free()
         {
-            this.IsOccupied = false;
+            IsOccupied = false;
             order.Clear();
         }
 
@@ -35,7 +35,7 @@ namespace Ucu.Poo.Restaurant
         
         public bool HasOrders()
         {
-            return this.order.Count > 0;
+            return order.Count > 0;
         }
     }
 }
